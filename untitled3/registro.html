@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro - Rafael Café</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            background-image: url('img/FondoCafeRafael.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 600px;
+            background-color: rgba(210, 180, 140, 0.7); /* beige pastel transparente */
+            padding: 40px;
+            border-radius: 12px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2em;
+            font-weight: bold;
+            color: #4b3b2a;
+        }
+
+        form label {
+            display: block;
+            margin-top: 15px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        form input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background-color: rgba(255, 255, 255, 0.5);
+            color: #2c1e10;
+        }
+
+        .form-buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .back {
+            background-color: white;
+            color: #6b4f3b;
+            border: 2px solid #6b4f3b;
+        }
+
+        .next {
+            background-color: #6b4f3b;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                width: 90%;
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 1.5em;
+            }
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border: 2px solid rgba(210, 180, 140, 0.6);
+        }
+
+    </style>
+</head>
+<body>
+<div class="container">
+    <header class="header">
+        <h1>Regístrate en Rafael Café</h1>
+    </header>
+
+    <form>
+        <label for="firstname">Nombre</label>
+        <input type="text" id="firstname" name="Nombre" required />
+
+        <label for="lastname">Apellido</label>
+        <input type="text" id="lastname" name="Apellido" required />
+
+        <label for="phone">Teléfono</label>
+        <input type="tel" id="phone" name="Teléfono" required />
+
+        <label for="address">Ubicación</label>
+        <input type="text" id="address" name="Ubicación" required />
+
+        <label for="city">Ciudad</label>
+        <input type="text" id="city" name="Ciudad" required />
+
+        <div class="form-buttons">
+            <button type="button" class="back" onclick="window.location.href='home.html'">Regresar</button>
+
+            <button type="submit" class="next">Registrarse</button>
+
+        </div>
+
+    </form>
+</div>
+</body>
+</html>
